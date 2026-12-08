@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Kofi Asante: client-based design, client-based research, innovation and a human-centered approach. UX design portfolio.">
+  <title>Kofi Asante | UX Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Playfair+Display:ital,wght@1,500;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind theme. darkMode:'media' makes every dark: variant follow the browser's prefers-color-scheme.
+    tailwind.config = {
+      darkMode: 'media',
+      theme: { extend: {
+        colors: {
+          buttermilk: { DEFAULT:'#FFF4CC', soft:'#FFFAE3', deep:'#D9C98A', cream:'#FFF3C4', gold:'#FFE79A', dim:'#D2CAA3' },
+          midnight:   { DEFAULT:'#0A1530', ink:'#0A1A3C', navy:'#0F2A6B', panel:'#11214A', slate:'#35446B', edge:'#2A3B70', link:'#1D3FBF' }
+        },
+        fontFamily: { display:['"Barlow Condensed"','Impact','sans-serif'],
+                      serif:['"Playfair Display"','Georgia','serif'],
+                      body:['Poppins','system-ui','sans-serif'] }
+      } }
+    }
+  </script>
+  <style>
+    html { scroll-behavior:smooth; scroll-padding-top:5rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+    :focus-visible { outline:3px solid #1D3FBF; outline-offset:3px; border-radius:4px; }
+    @media (prefers-color-scheme: dark) { :focus-visible { outline-color:#FFE79A; } }
+  </style>
+</head>
+<body class="bg-buttermilk dark:bg-midnight font-body text-base leading-relaxed text-midnight-ink dark:text-buttermilk-cream antialiased md:text-lg">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-midnight-navy dark:focus:bg-buttermilk-gold focus:px-4 focus:py-2 focus:text-buttermilk dark:focus:text-midnight">Skip to content</a>
+
+  <header class="sticky top-4 z-40 px-4">
+    <div class="mx-auto flex max-w-2xl flex-wrap items-center justify-between gap-x-6 gap-y-2 rounded-3xl border border-buttermilk-deep dark:border-midnight-edge bg-buttermilk-soft/95 dark:bg-midnight-panel/95 px-4 py-2 shadow-lg backdrop-blur">
+      <a href="#top" class="flex items-center gap-3 font-semibold">
+        <!-- Swap the span for: <img src="images/kofi.jpg" alt="" class="h-10 w-10 rounded-full object-cover"> -->
+        <span class="flex h-10 w-10 items-center justify-center rounded-full bg-midnight-navy dark:bg-buttermilk-gold text-sm text-buttermilk dark:text-midnight" aria-hidden="true">KA</span>
+        Kofi Asante
+      </a>
+      <nav aria-label="Main">
+        <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">
+          <li><a class="py-1 underline-offset-4 hover:underline" href="#work">Work</a></li>
+          <li><a class="py-1 underline-offset-4 hover:underline" href="#documents">Documents</a></li>
+          <li><a class="py-1 underline-offset-4 hover:underline" href="#experience">Experience</a></li>
+          <li><a class="py-1 underline-offset-4 hover:underline" href="#about">About</a></li>
+          <li><a class="py-1 underline-offset-4 hover:underline" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="mx-auto max-w-6xl px-6">
+
+    <!-- HERO: the oversized italic wordmark is the memorable element -->
+    <section id="top" aria-labelledby="hero-title" class="pb-16 pt-10 md:pb-24">
+      <p class="flex items-center gap-2 text-sm text-midnight-slate dark:text-buttermilk-dim">
+        <span class="h-2.5 w-2.5 rounded-full bg-green-600 dark:bg-green-400" aria-hidden="true"></span>
+        Available for co-op and internships · Brantford <span id="clock"></span>
+      </p>
+      <h1 id="hero-title" class="mt-10 font-display text-[clamp(4.5rem,19vw,14rem)] font-extrabold italic leading-[0.82] tracking-tight">Kofi Asante</h1>
+      <p class="mt-10 max-w-[40ch] font-serif text-2xl italic md:text-4xl md:leading-snug">Client-based design, client-based research, innovation and a human-centered approach.</p>
+      <p class="mt-5 max-w-[52ch] text-midnight-slate dark:text-buttermilk-dim">I’m a UX design student who plans studies, maps services and builds small tools people can use.</p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="#work" class="rounded-md bg-midnight-navy dark:bg-buttermilk-gold px-6 py-3 font-semibold text-buttermilk dark:text-midnight hover:opacity-90">See my work</a>
+        <a href="#documents" class="rounded-md border-2 border-midnight-navy dark:border-buttermilk-gold px-6 py-3 font-semibold hover:bg-buttermilk-soft dark:hover:bg-midnight-panel">Read my documents</a>
+      </div>
+    </section>
+
+    <!-- WORK: tabbed case studies -->
+    <section id="work" class="border-t border-buttermilk-deep dark:border-midnight-edge py-16" aria-labelledby="work-title">
+      <h2 id="work-title" class="font-display text-5xl font-extrabold italic md:text-6xl">Work</h2>
+
+      <div role="tablist" aria-label="Projects" class="mt-8 flex flex-wrap gap-x-8 gap-y-2 border-b border-buttermilk-deep dark:border-midnight-edge">
+        <button role="tab" id="t0" aria-controls="p0" aria-selected="true" class="-mb-px border-b-2 border-transparent py-2 text-midnight-slate dark:text-buttermilk-dim aria-selected:border-midnight-navy dark:aria-selected:border-buttermilk-gold aria-selected:font-semibold aria-selected:text-midnight-ink dark:aria-selected:text-buttermilk-cream">Best Buy vs Staples</button>
+        <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1" class="-mb-px border-b-2 border-transparent py-2 text-midnight-slate dark:text-buttermilk-dim aria-selected:border-midnight-navy dark:aria-selected:border-buttermilk-gold aria-selected:font-semibold aria-selected:text-midnight-ink dark:aria-selected:text-buttermilk-cream">Dollarama blueprint</button>
+        <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" class="-mb-px border-b-2 border-transparent py-2 text-midnight-slate dark:text-buttermilk-dim aria-selected:border-midnight-navy dark:aria-selected:border-buttermilk-gold aria-selected:font-semibold aria-selected:text-midnight-ink dark:aria-selected:text-buttermilk-cream">G1 practice quiz</button>
+        <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" class="-mb-px border-b-2 border-transparent py-2 text-midnight-slate dark:text-buttermilk-dim aria-selected:border-midnight-navy dark:aria-selected:border-buttermilk-gold aria-selected:font-semibold aria-selected:text-midnight-ink dark:aria-selected:text-buttermilk-cream">Looking Back</button>
+      </div>
+
+      <!-- Each panel: replace the grey figure with <img src="images/name.png" alt="describe it" class="w-full rounded-xl"> -->
+      <div id="p0" role="tabpanel" aria-labelledby="t0" class="grid gap-10 pt-10 md:grid-cols-2">
+        <div>
+          <p class="font-serif text-lg italic text-midnight-slate dark:text-buttermilk-dim">Research project</p>
+          <h3 class="mt-1 font-serif text-4xl font-medium italic md:text-5xl">Best Buy vs Staples</h3>
+          <h4 class="mt-8 font-semibold">Background</h4>
+          <p class="mt-2 max-w-[52ch] text-midnight-slate dark:text-buttermilk-dim">A study plan and baseline comparing how shoppers complete a laptop-buying task on Best Buy and Staples.</p>
+          <h4 class="mt-8 font-semibold">Overview</h4>
+          <dl class="mt-2 grid grid-cols-3 gap-4 text-sm"><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Course</dt><dd class="font-semibold">UX215</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Type</dt><dd class="font-semibold">Group project</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Focus</dt><dd class="font-semibold">Usability baseline</dd></div></dl>
+          <p class="mt-8"><a href="#documents" class="font-semibold underline underline-offset-4">Read the study plan<span class="sr-only"> in Documents</span></a></p>
+        </div>
+        <figure class="flex aspect-[4/3] items-center justify-center rounded-xl bg-buttermilk-soft dark:bg-midnight-panel text-midnight-slate dark:text-buttermilk-dim" role="img" aria-label="Study plan screenshot goes here"><span class="text-sm">Add screenshot</span></figure>
+      </div>
+
+      <div id="p1" role="tabpanel" aria-labelledby="t1" hidden class="grid gap-10 pt-10 md:grid-cols-2">
+        <div>
+          <p class="font-serif text-lg italic text-midnight-slate dark:text-buttermilk-dim">Service design</p>
+          <h3 class="mt-1 font-serif text-4xl font-medium italic md:text-5xl">Dollarama blueprint</h3>
+          <h4 class="mt-8 font-semibold">Background</h4>
+          <p class="mt-2 max-w-[52ch] text-midnight-slate dark:text-buttermilk-dim">A blueprint of the in-store experience that separates frontstage and backstage actions, with stakeholder mapping and pain-point analysis.</p>
+          <h4 class="mt-8 font-semibold">Overview</h4>
+          <dl class="mt-2 grid grid-cols-3 gap-4 text-sm"><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Method</dt><dd class="font-semibold">Service blueprint</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Subject</dt><dd class="font-semibold">Dollarama</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Focus</dt><dd class="font-semibold">Pain points</dd></div></dl>
+        </div>
+        <figure class="flex aspect-[4/3] items-center justify-center rounded-xl bg-buttermilk-soft dark:bg-midnight-panel text-midnight-slate dark:text-buttermilk-dim" role="img" aria-label="Service blueprint image goes here"><span class="text-sm">Add blueprint image</span></figure>
+      </div>
+
+      <div id="p2" role="tabpanel" aria-labelledby="t2" hidden class="grid gap-10 pt-10 md:grid-cols-2">
+        <div>
+          <p class="font-serif text-lg italic text-midnight-slate dark:text-buttermilk-dim">Self-initiated build</p>
+          <h3 class="mt-1 font-serif text-4xl font-medium italic md:text-5xl">G1 practice quiz</h3>
+          <h4 class="mt-8 font-semibold">Background</h4>
+          <p class="mt-2 max-w-[52ch] text-midnight-slate dark:text-buttermilk-dim">A self-contained practice quiz with 133 image-based questions for Ontario G1 test preparation.</p>
+          <h4 class="mt-8 font-semibold">Overview</h4>
+          <dl class="mt-2 grid grid-cols-3 gap-4 text-sm"><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Questions</dt><dd class="font-semibold">133</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Built with</dt><dd class="font-semibold">HTML, CSS, JS</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Audience</dt><dd class="font-semibold">G1 test takers</dd></div></dl>
+          <p class="mt-8"><a href="#" class="font-semibold underline underline-offset-4">Try the quiz</a></p>
+        </div>
+        <figure class="flex aspect-[4/3] items-center justify-center rounded-xl bg-buttermilk-soft dark:bg-midnight-panel text-midnight-slate dark:text-buttermilk-dim" role="img" aria-label="Quiz screenshot goes here"><span class="text-sm">Add screenshot</span></figure>
+      </div>
+
+      <div id="p3" role="tabpanel" aria-labelledby="t3" hidden class="grid gap-10 pt-10 md:grid-cols-2">
+        <div>
+          <p class="font-serif text-lg italic text-midnight-slate dark:text-buttermilk-dim">Front-end and branding</p>
+          <h3 class="mt-1 font-serif text-4xl font-medium italic md:text-5xl">Looking Back</h3>
+          <h4 class="mt-8 font-semibold">Background</h4>
+          <p class="mt-2 max-w-[52ch] text-midnight-slate dark:text-buttermilk-dim">Reflections on past experiences written in Markdown, with a custom brand: two Google Fonts, a colour palette in CSS variables, and a themed nav and footer.</p>
+          <h4 class="mt-8 font-semibold">Overview</h4>
+          <dl class="mt-2 grid grid-cols-3 gap-4 text-sm"><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Course</dt><dd class="font-semibold">UX220</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Content</dt><dd class="font-semibold">Markdown items</dd></div><div><dt class="text-midnight-slate dark:text-buttermilk-dim">Styling</dt><dd class="font-semibold">Custom CSS</dd></div></dl>
+          <p class="mt-8"><a href="#" class="font-semibold underline underline-offset-4">Visit Looking Back</a></p>
+        </div>
+        <figure class="flex aspect-[4/3] items-center justify-center rounded-xl bg-buttermilk-soft dark:bg-midnight-panel text-midnight-slate dark:text-buttermilk-dim" role="img" aria-label="Looking Back site screenshot goes here"><span class="text-sm">Add screenshot</span></figure>
+      </div>
+    </section>
+
+    <!-- DOCUMENTS: PDF reader. Add files to the docs/ folder, then list them in the DOCS array below. -->
+    <section id="documents" class="border-t border-buttermilk-deep dark:border-midnight-edge py-16" aria-labelledby="docs-title">
+      <h2 id="docs-title" class="font-display text-5xl font-extrabold italic md:text-6xl">Documents</h2>
+      <p class="mt-3 max-w-[60ch] text-midnight-slate dark:text-buttermilk-dim">Read my resume and project documents here, or download a copy.</p>
+      <div class="mt-8 grid gap-8 md:grid-cols-[18rem_1fr]">
+        <ul id="doc-list" class="space-y-2" aria-label="Documents"></ul>
+        <div>
+          <p id="doc-note" class="mb-3 text-midnight-slate dark:text-buttermilk-dim"></p>
+          <iframe id="doc-viewer" title="Document viewer" class="h-[70vh] w-full rounded-xl border border-buttermilk-deep dark:border-midnight-edge bg-buttermilk-soft dark:bg-midnight-panel" hidden></iframe>
+          <p id="doc-empty" class="rounded-xl border border-buttermilk-deep dark:border-midnight-edge bg-buttermilk-soft dark:bg-midnight-panel p-6 text-midnight-slate dark:text-buttermilk-dim" hidden>Choose a document to read it here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="border-t border-buttermilk-deep dark:border-midnight-edge py-16" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="font-display text-5xl font-extrabold italic md:text-6xl">Experience</h2>
+      <ul class="mt-8 divide-y divide-buttermilk-deep dark:divide-midnight-edge">
+        <li class="py-5 md:grid md:grid-cols-[1fr_2fr] md:gap-8"><h3 class="font-semibold">Student IT Technician</h3><p class="text-midnight-slate dark:text-buttermilk-dim">WLU ICT Service Desk. Helping students and staff solve technical problems.</p></li>
+        <li class="py-5 md:grid md:grid-cols-[1fr_2fr] md:gap-8"><h3 class="font-semibold">Head of Finance</h3><p class="text-midnight-slate dark:text-buttermilk-dim">Intercultural Association of Brantford.</p></li>
+        <li class="py-5 md:grid md:grid-cols-[1fr_2fr] md:gap-8"><h3 class="font-semibold">Ambassador</h3><p class="text-midnight-slate dark:text-buttermilk-dim">Off-Campus Housing, Laurier Brantford.</p></li>
+        <li class="py-5 md:grid md:grid-cols-[1fr_2fr] md:gap-8"><h3 class="font-semibold">Events Team Member</h3><p class="text-midnight-slate dark:text-buttermilk-dim">UXD Association.</p></li>
+        <li class="py-5 md:grid md:grid-cols-[1fr_2fr] md:gap-8"><h3 class="font-semibold">Administrative &amp; Project Coordinator</h3><p class="text-midnight-slate dark:text-buttermilk-dim">The Vine Youth Group. Coordinated projects and ran AV and sound setup at WLU’s Odeon Building.</p></li>
+        <li class="py-5 md:grid md:grid-cols-[1fr_2fr] md:gap-8"><h3 class="font-semibold">Barista &amp; Cashier</h3><p class="text-midnight-slate dark:text-buttermilk-dim">Mimi’s Bakery. Front-line customer service.</p></li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="border-t border-buttermilk-deep dark:border-midnight-edge py-16" aria-labelledby="about-title">
+      <h2 id="about-title" class="font-display text-5xl font-extrabold italic md:text-6xl">About</h2>
+      <div class="mt-6 max-w-[62ch] space-y-4">
+        <p>I’m studying UX Design at Wilfrid Laurier University’s Brantford campus. My coursework covers service design, usability research and front-end development, and I like pairing research with building so ideas get tested in a working form.</p>
+        <p>Before Laurier I completed the International Baccalaureate Certificate at Tema International School (2023) and earned a Duke of Edinburgh Award. Outside class I take photographs and help run AV for a youth group.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="border-t border-buttermilk-deep dark:border-midnight-edge py-16" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="font-display text-5xl font-extrabold italic md:text-6xl">Contact</h2>
+      <p class="mt-3 max-w-[60ch] text-midnight-slate dark:text-buttermilk-dim">Looking for a co-op, internship or part-time role? I’d like to hear about your team.</p>
+      <ul class="mt-6 space-y-2 font-semibold">
+        <li><a class="underline underline-offset-4" href="mailto:you@example.com">you@example.com</a></li>
+        <li><a class="underline underline-offset-4" href="https://github.com/YOUR-USERNAME" rel="noopener">GitHub</a></li>
+        <li><a class="underline underline-offset-4" href="https://www.linkedin.com/in/YOUR-PROFILE" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="border-t border-buttermilk-deep dark:border-midnight-edge">
+    <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-6 py-8 text-sm text-midnight-slate dark:text-buttermilk-dim">
+      <p>© 2026 Kofi Asante. Brantford, Ontario.</p>
+      <p>Built with Tailwind CSS and AI assistance.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ---- Brantford clock ----
+    const clock = document.getElementById('clock');
+    const tick = () => clock.textContent = new Date().toLocaleTimeString('en-CA', { hour:'numeric', minute:'2-digit', timeZone:'America/Toronto' });
+    tick(); setInterval(tick, 30000);
+
+    // ---- Tabs ----
+    const tabs = [...document.querySelectorAll('[role=tab]')];
+    function selectTab(t) {
+      tabs.forEach(x => {
+        const on = x === t;
+        x.setAttribute('aria-selected', on);
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+      });
+      t.focus();
+    }
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => selectTab(t));
+      t.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight') selectTab(tabs[(i + 1) % tabs.length]);
+        if (e.key === 'ArrowLeft') selectTab(tabs[(i - 1 + tabs.length) % tabs.length]);
+      });
+    });
+
+    // ---- Documents: put files in /docs, then add one line per file here ----
+    const DOCS = [
+      { title: 'Resume', file: 'docs/resume.pdf', note: 'My current resume.' },
+      { title: 'UX215 study plan and baseline', file: 'docs/ux215-study-plan.pdf', note: 'Best Buy vs Staples usability study.' }
+      // { title: 'Name shown', file: 'docs/your-file.pdf', note: 'One-line description.' }
+    ];
+    const list = document.getElementById('doc-list'), viewer = document.getElementById('doc-viewer'),
+          note = document.getElementById('doc-note'), empty = document.getElementById('doc-empty');
+    function show(d) {
+      const isPdf = d.file.toLowerCase().endsWith('.pdf');
+      note.innerHTML = '';
+      note.append(d.note + ' ');
+      const a = document.createElement('a');
+      a.href = d.file; a.className = 'font-semibold underline underline-offset-4';
+      a.textContent = isPdf ? 'Open or download the PDF' : 'Download ' + d.title;
+      if (!isPdf) a.setAttribute('download', '');
+      note.append(a);
+      viewer.hidden = !isPdf; empty.hidden = true;
+      if (isPdf) { viewer.src = d.file; viewer.title = d.title + ' (PDF)'; }
+      list.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.file === d.file));
+    }
+    DOCS.forEach(d => {
+      const li = document.createElement('li'), b = document.createElement('button');
+      b.textContent = d.title; b.dataset.file = d.file; b.setAttribute('aria-pressed', 'false');
+      b.className = 'w-full rounded-md border border-buttermilk-deep dark:border-midnight-edge bg-buttermilk-soft dark:bg-midnight-panel px-4 py-3 text-left aria-pressed:border-midnight-navy dark:aria-pressed:border-buttermilk-gold aria-pressed:bg-midnight-navy dark:aria-pressed:bg-buttermilk-gold aria-pressed:text-buttermilk dark:aria-pressed:text-midnight';
+      b.addEventListener('click', () => show(d));
+      li.append(b); list.append(li);
+    });
+    if (DOCS.length) show(DOCS[0]); else { empty.textContent = 'Documents will appear here.'; empty.hidden = false; }
+  </script>
+</body>
+</html>
